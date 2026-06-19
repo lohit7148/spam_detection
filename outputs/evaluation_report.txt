@@ -1,0 +1,32 @@
+SPAM DETECTION - MODEL EVALUATION REPORT
+==================================================
+
+Multinomial Naive Bayes
+  accuracy  : 1.0000
+  precision : 1.0000
+  recall    : 1.0000
+  f1        : 1.0000
+
+Logistic Regression
+  accuracy  : 1.0000
+  precision : 1.0000
+  recall    : 1.0000
+  f1        : 1.0000
+
+Linear SVM
+  accuracy  : 1.0000
+  precision : 1.0000
+  recall    : 1.0000
+  f1        : 1.0000
+
+BEST MODEL (by F1 score): Multinomial Naive Bayes
+
+Detailed classification report for best model:
+              precision    recall  f1-score   support
+
+         ham       1.00      1.00      1.00        80
+        spam       1.00      1.00      1.00        60
+
+    accuracy                           1.00       140
+   macro avg       1.00      1.00      1.00       140
+weighted avg       1.00      1.00      1.00       140
